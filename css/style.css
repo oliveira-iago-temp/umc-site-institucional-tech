@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  color: #333;
+  padding-top: 4.5rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  flex: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.header--light {
+  background: #fff;
+}
+
+.header--light .logo,
+.header--light nav a {
+  color: #2776EA;
+}
+
+.header--blue {
+  background: #2776EA;
+}
+
+.header--blue .logo,
+.header--blue nav a {
+  color: #fff;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* Hero (Home) */
+.hero {
+  background-size: cover;
+  background-position: center;
+  background-color: #1a1a2e;
+  padding: 4rem 2rem;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+.hero__content {
+  max-width: 600px;
+}
+
+.hero__content h1 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero__content p {
+  color: #fff;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.btn--primary {
+  background: #fff;
+  color: #2776EA;
+}
+
+.btn--primary::after {
+  content: "→";
+}
+
+/* Seções (Home) */
+.section {
+  padding: 3rem 2rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section--white {
+  background: #fff;
+}
+
+.section h2 {
+  color: #333;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.section > p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.section--narrow > h2,
+.section--narrow > p {
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Missão */
+.section--missao {
+  text-align: left;
+}
+
+.missao {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.missao__img {
+  flex: 0 0 45%;
+}
+
+.missao__img img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.missao__texto h2 {
+  margin-bottom: 1rem;
+}
+
+.missao__texto p {
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Valores / Cards */
+.valores {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 2rem;
+  max-width: 280px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  text-align: left;
+}
+
+.card__icone {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.card h3 {
+  color: #2776EA;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Footer */
+.footer {
+  background: #2776EA;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 2rem;
+}
+
+.footer p {
+  font-size: 0.9rem;
+}
+
+/* Página Serviços */
+.banner-pagina {
+  background: #2776EA;
+  padding: 3rem 2rem;
+}
+
+.banner-pagina h1 {
+  color: #fff;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.conteudo-pagina {
+  background: #fff;
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.servico {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.servico__icone {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+.servico__texto h2 {
+  color: #333;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.servico__texto p {
+  color: #555;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.servico__divisor {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 2rem 0;
+}
+
+/* Responsivo básico */
+@media (max-width: 768px) {
+  .missao {
+    flex-direction: column;
+  }
+  .missao__img {
+    flex: none;
+    width: 100%;
+  }
+  .servico {
+    flex-direction: column;
+  }
+}
